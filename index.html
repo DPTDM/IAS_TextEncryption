@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>IAS Text Encryption</title>
+  <style>
+    body { font-family: Arial; margin: 20px; }
+    .container { display: flex; gap: 40px; }
+    .box { flex: 1; }
+    textarea { width: 100%; height: 100px; }
+    button { margin-top: 10px; padding: 5px 10px; }
+    p { margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <h2>Text Encryption App</h2>
+
+  <div class="container">
+
+    <div class="box">
+      <h3>Encrypt</h3>
+      <textarea id="plainInput" placeholder="Enter plaintext"></textarea><br>
+      <button onclick="encrypt()">Encrypt</button>
+      <p><strong>Ciphertext:</strong> <span id="cipher"></span></p>
+    </div>
+
+
+    <div class="box">
+      <h3>Decrypt</h3>
+      <textarea id="cipherInput" placeholder="Enter ciphertext"></textarea><br>
+      <button onclick="decrypt()">Decrypt</button>
+      <p><strong>Plaintext:</strong> <span id="plain"></span></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
