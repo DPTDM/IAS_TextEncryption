@@ -5,7 +5,7 @@ function createWindow() {
     width: 800,
     height: 600,
   });
-  win.loadFile('index.html'); // later you’ll add your HTML app here
+  win.loadFile('index.html');
 }
 
 app.whenReady().then(createWindow);
